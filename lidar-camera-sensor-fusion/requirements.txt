@@ -1,0 +1,15 @@
+# Core (needed for everything except training/inference)
+numpy>=1.26
+scipy>=1.11
+Pillow>=10.0
+matplotlib>=3.8
+PyYAML>=6.0
+pandas>=2.1          # notebooks / result tables
+
+# Deep learning (install the build matching your CUDA version: https://pytorch.org/get-started/locally/)
+torch>=2.3
+torchvision>=0.18    # only used if camera.backbone: resnet18
+
+# Optional
+jupyter>=1.0         # to run notebooks/
+# OpenCV and Open3D are intentionally NOT required: image IO uses Pillow, visualisation uses Matplotlib.

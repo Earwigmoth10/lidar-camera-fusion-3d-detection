@@ -1,0 +1,53 @@
+# lidar-model configuration. All three configs share data/train/loss settings so comparisons are fair.
+# Override from the command line:  python scripts/train_lidar.py --override train.epochs=2 data.subset=64
+experiment: lidar
+seed: 42
+
+data:
+  root: data/raw/kitti            # folder that contains training/ (and testing/)
+  split_dir: data/processed/splits  # train.txt / val.txt / test.txt (see scripts/make_splits.py)
+  classes: [Car, Pedestrian, Cyclist]
+  image_size: [192, 640]          # (H, W) network input; letterboxed, aspect ratio preserved
+  point_cloud_range: [0.0, -40.0, -3.0, 70.4, 40.0, 1.0]   # xmin ymin zmin xmax ymax zmax (LiDAR frame, metres)
+  voxel_size: 0.32                # pillar width (m) -> 220 x 250 pillar grid
+  max_points_per_pillar: 32
+  max_pillars: 12000
+  max_objs: 64
+  num_workers: 2
+  photometric_aug: true
+  global_aug: true                # LiDAR rotation/scale with matching projection-matrix update
+  subset: null                    # set to e.g. 64 for a quick debug run
+
+model:
+  type: lidar
+  out_stride: 2                   # BEV cell = voxel_size * out_stride = 0.64 m
+  bev_channels: 64
+  camera: {backbone: tiny_resnet, pretrained: false, freeze_backbone: false, out_channels: 64}
+  lidar:  {pillar_channels: 64, backbone_channels: [64, 128, 256], out_channels: 64}
+  lift:   {z_samples: [-1.6, -1.0, -0.4, 0.2]}   # heights (m, LiDAR frame; ground ~ -1.7) sampled above each BEV cell
+  head:   {channels: 64}
+
+loss:
+  heatmap: 1.0
+  offset: 1.0
+  z: 1.0
+  dim: 1.0
+  rot: 1.0
+  unit_norm: 0.0
+
+train:
+  epochs: 40
+  batch_size: 4
+  lr: 0.001
+  weight_decay: 0.01
+  warmup_frac: 0.1
+  grad_clip: 10.0
+  amp: true                       # only used on CUDA
+  device: auto                    # auto | cpu | cuda
+  early_stop_patience: 8
+  deterministic: false
+  max_steps_per_epoch: null       # set small for smoke tests
+  max_val_steps: null
+
+paths:
+  checkpoints: checkpoints        # git-ignored

@@ -202,6 +202,8 @@ Simplified **KITTI-style R40 AP** - 3D and BEV; IoU 0.7 (Car) / 0.5 (Pedestrian,
 <img width="1600" height="1000" alt="synthetic_orbit" src="https://github.com/user-attachments/assets/422544ef-fc6b-46e0-8a6f-119d8de7f14c" />
 <br>
 <sub>Orbiting 3D view of a synthetic intersection</sub>
+  <img width="520" height="740" alt="lidar_scan" src="https://github.com/user-attachments/assets/33b7e147-7d2b-4cd7-858e-23fe7d7daee0" />
+
 </div>
 
 <table>

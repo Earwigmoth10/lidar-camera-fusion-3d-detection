@@ -183,19 +183,6 @@ python scripts/visualize_predictions.py --models fusion=... --ids 000010        
 
 ---
 
-##  Experiments
-
-
-| ID | Question | Status |
-|---|---|---|
-| **A** | Camera-only vs LiDAR-only |   run |
-| **B** | Fusion vs the best single modality |   run |
-| **C** | Concat vs gated vs cross-attention |   run |
-| **D** | Degraded / missing sensor (simulated) |  run |
-| **E** | AP by distance and point density |  run |
-| **F** | Visibility conditions |  planned on KITTI  → nuScenes |
-
-**Fairness rules:** same split, augmentation, loss, optimiser, schedule, epochs and evaluator for every model; validation set for all selection; test set once; ideally 3 seeds → mean ± std. Details: [`research/experiments.md`](research/experiments.md).
 
 ---
 

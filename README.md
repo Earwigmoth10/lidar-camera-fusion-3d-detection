@@ -223,26 +223,26 @@ Simplified **KITTI-style R40 AP** - 3D and BEV; IoU 0.7 (Car) / 0.5 (Pedestrian,
 
 <table>
 <tr>
-<td><img width="2240" height="980" alt="synthetic_scene_highway" src="https://github.com/user-attachments/assets/24a1cc2f-13ee-4b59-928b-55f2fb7f7bb7" /><br><sub>Highway</sub></td>
-<td><img width="2240" height="980" alt="synthetic_demo" src="https://github.com/user-attachments/assets/5d482775-eab9-4eba-ae90-c36e5ff40e4c" />
+<td><img width="2240" height="915" alt="synthetic_scene_highway" src="https://github.com/user-attachments/assets/d81b7b06-9897-47cc-a395-9682ca9d5cc8" /><br><sub>Highway</sub></td>
+<td><img width="2240" height="923" alt="synthetic_demo" src="https://github.com/user-attachments/assets/fe8a9d48-8f98-420f-b0c6-649dd982ea3a" />
 <br><sub>3D + bird's-eye view</sub></td>
 </tr>
 </table>
 
 <div align="center">
-<img width="2100" height="924" alt="synthetic_beam_density" src="https://github.com/user-attachments/assets/6fb495b2-f172-48ea-b618-1d223d3e4ae4" />
+<img width="2100" height="870" alt="synthetic_beam_density" src="https://github.com/user-attachments/assets/6312bc59-1910-49b5-b2b3-bbfce8b75fa3" />
 <br>
 <sub>Same scene with 64 / 32 / 16 beams: fewer beams → sparser far objects</sub>
 <br><br>
-<img width="1800" height="1380" alt="synthetic_degradations" src="https://github.com/user-attachments/assets/af71ec5e-282c-4037-86b9-0de40e5e4ea0" />
+<img width="1800" height="1316" alt="synthetic_degradations" src="https://github.com/user-attachments/assets/7a461f6a-0466-44cf-adf1-cda29279f7fe" />
 <br>
 <sub>The LiDAR degradations used by Experiment D, rendered with the repo's own <code>src/data/transforms.py</code></sub>
 <br><br>
-<img width="1820" height="1625" alt="synthetic_camera_projection" src="https://github.com/user-attachments/assets/8bf4389c-56ff-41f1-b5a3-b0b86bf4e06a" />
+<img width="1820" height="1568" alt="synthetic_camera_projection" src="https://github.com/user-attachments/assets/52a7a6dc-d992-4b36-afb2-74cf7587d465" />
 <br>
 <sub>LiDAR projected through a (synthetic, KITTI-like) calibration into an image plane</sub>
 <br><br>
-<img width="1110" height="772" alt="synthetic_points_vs_distance" src="https://github.com/user-attachments/assets/3034e84b-2868-45cf-8b61-9de58ba68b96" />
+<img width="1110" height="740" alt="synthetic_points_vs_distance" src="https://github.com/user-attachments/assets/f1996f70-fd20-4a93-93d2-bb6d2f9dd478" />
 <br>
 <sub>Why far objects are hard: points per car vs distance. Small crossings between curves are sampling artefacts of the toy sensor model.</sub>
 </div>

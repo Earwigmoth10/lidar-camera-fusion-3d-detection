@@ -181,10 +181,6 @@ python scripts/visualize_predictions.py --models fusion=... --ids 000010        
 
 **Configuration** lives in `configs/{camera,lidar,fusion}_config.yaml` (shared data/train/loss settings for a fair comparison). Common overrides: `train.epochs`, `train.batch_size`, `data.subset`, `model.fusion.type`, `model.camera.backbone=resnet18`, `seed`.
 
----
-
-
----
 
 ##  Evaluation protocol
 

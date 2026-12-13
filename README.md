@@ -223,7 +223,11 @@ Simplified **KITTI-style R40 AP** - 3D and BEV; IoU 0.7 (Car) / 0.5 (Pedestrian,
 
 <table>
 <tr>
-<td><img src="docs/figures/synthetic_scene_intersection.png" alt="Synthetic intersection"><br><sub>Intersection</sub></td>
+<td><img width="2240" height="912" alt="synthetic_scene_intersection" src="https://github.com/user-attachments/assets/4a437b95-a857-4800-9920-93316e3acd99" /><br><sub>Intersection</sub></td>
+</tr>
+<tr>
+<td><img width="2240" height="923" alt="synthetic_demo" src="https://github.com/user-attachments/assets/847b8e70-007d-4583-b5bb-19ee703b0444" />
+<br><sub>Intersection</sub></td>
 </tr>
 <tr>
 <td><img width="2240" height="980" alt="synthetic_scene_highway" src="https://github.com/user-attachments/assets/24a1cc2f-13ee-4b59-928b-55f2fb7f7bb7" /><br><sub>Highway</sub></td>
